@@ -1,1 +1,7 @@
 .env
+faiss_index/
+vector_db/
+downloades/
+uploads/
+__pycache__/
+*.pyc
